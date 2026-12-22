@@ -25,11 +25,17 @@ A portfolio-quality authentication demo built with Next.js, Supabase, and TypeSc
 
 ## Screenshots
 
-<!-- Add screenshots here after capturing -->
-- Landing page
-- Login / Sign up (split-screen)
-- Dashboard
-- Account page
+**Landing page**
+
+![Landing page](docs/screenshots/landing.png)
+
+**Log in**
+
+![Log in page](docs/screenshots/login.png)
+
+**Sign up**
+
+![Sign up page](docs/screenshots/signup.png)
 
 ## Project Structure
 
@@ -52,9 +58,7 @@ auth-showcase/
 │   └── auth.ts           # Server actions (signUp, signIn, signOut, etc.)
 ├── supabase/
 │   └── migrations/       # SQL for profiles + RLS
-├── proxy.ts              # Session refresh + route protection
-└── docs/
-    └── ARCHITECTURE.md   # Detailed architecture notes
+└── proxy.ts              # Session refresh + route protection
 ```
 
 ## Local Setup
@@ -62,8 +66,8 @@ auth-showcase/
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
-cd auth-showcase
+git clone https://github.com/cfetterolf37/supabase-auth-showcase.git
+cd supabase-auth-showcase
 npm install
 ```
 
